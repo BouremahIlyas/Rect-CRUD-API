@@ -1,0 +1,187 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 2px solid #ddd;
+    text-align: center;
+    padding: 8px;
+}
+
+th {
+    background-color: #207c23; 
+    color: white;
+    font-size: 1.2rem;
+}
+
+td {
+    background-color: #fff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+img {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* Action buttons */
+button:active {
+    transform: scale(0.98);
+}
+
+button:first-of-type {
+    background-color: #f44336; 
+    color: white;
+}
+
+button:first-of-type:hover {
+    background-color: #d32f2f; 
+}
+
+button:last-of-type {
+    background-color: #207c23; 
+    color: white;
+}
+
+button:last-of-type:hover {
+    background-color: #388E3C; 
+}
+
+
+button[style] {
+    border: 2px solid #1928;
+    color: red;
+}
+
+h2 {
+    color: #207c23; 
+}
+
+a {
+    text-decoration: none;
+}
+
+a button {
+    margin: 10px 0;
+    background-color: #207c23; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+a button:hover {
+    background-color: #388E3C; 
+}
+
+
+div > h2 {
+    margin-top: 30px;
+}
+
+
+
+form {
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border: 2px solid #207c23; 
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #207c23; 
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input[type="text"],
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+/* Fieldset styling */
+fieldset {
+    border: 2px solid #207c23; 
+    border-radius: 5px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+legend {
+    color: #1cc922; 
+    font-weight: bold;
+}
+
+label input[type="radio"] + span {
+    margin-left: 5px;
+    color: #333;
+}
+
+p {
+    text-align: center;
+    color: #f02011; 
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+
+a button {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
